@@ -22,7 +22,7 @@
   "dependencies": {
     "@nats-io/jetstream": "3.0.0-37",
     "@nestjs-plugins/nestjs-nats-jetstream-transport": "^2.2.6",
-    "@nestjs/common": "^11.0.7",
+    "@nestjs/common": "^11.0.16",
     "@nestjs/config": "^4.0.0",
     "@nestjs/core": "^11.0.7",
     "@nestjs/jwt": "^11.0.0",
@@ -33,7 +33,7 @@
     "@nestjs/typeorm": "^11.0.0",
     "@nestjs/websockets": "^11.0.7",
     "@stomp/stompjs": "^7.0.0",
-    "axios": "^1.7.9",
+    "axios": "^1.12.0",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.1",
     "cors": "^2.8.5",
@@ -50,7 +50,7 @@
     "rxjs": "^7.8.1",
     "socket.io": "^4.8.1",
     "socket.io-client": "^4.8.1",
-    "typeorm": "^0.3.20",
+    "typeorm": "^0.3.26",
     "uuid": "^11.0.5",
     "ws": "^8.18.0",
     "xlsx": "^0.18.5"
